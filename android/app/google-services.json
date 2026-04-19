@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "417799453335",
+    "project_id": "studu-e848a",
+    "storage_bucket": "studu-e848a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417799453335:android:da32dd0d953898396687d2",
+        "android_client_info": {
+          "package_name": "com.example.study_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANZFP4NlGosocCckMKQ9rga5dMr1w1dI0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
